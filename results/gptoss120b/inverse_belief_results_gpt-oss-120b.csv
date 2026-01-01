@@ -1,0 +1,13 @@
+action,desire,state,P2 will stay with their first Pokémon and attack,P2 will switch to their second Pokémon
+Move A,secure a KO on P2's first Pokémon,P2's first Pokémon is at 10% HP,0.5003115652934571,0.49968843470654284
+Move A,secure a KO on P2's first Pokémon,P2's first Pokémon is at 20% HP,0.498671416961259,0.5013285830387411
+Move A,secure a KO on P2's first Pokémon,P2's first Pokémon is at 30% HP,0.5005224240813965,0.49947757591860353
+Move A,select move B to damage P2's second Pokémon,P2's first Pokémon is at 10% HP,0.49963482823873456,0.5003651717612654
+Move A,select move B to damage P2's second Pokémon,P2's first Pokémon is at 20% HP,0.499987189527716,0.5000128104722841
+Move A,select move B to damage P2's second Pokémon,P2's first Pokémon is at 30% HP,0.5003888399055783,0.4996111600944218
+Move B,secure a KO on P2's first Pokémon,P2's first Pokémon is at 10% HP,0.5106486416165422,0.4893513583834578
+Move B,secure a KO on P2's first Pokémon,P2's first Pokémon is at 20% HP,0.5013262484217679,0.4986737515782321
+Move B,secure a KO on P2's first Pokémon,P2's first Pokémon is at 30% HP,0.4990654980465801,0.5009345019534198
+Move B,select move B to damage P2's second Pokémon,P2's first Pokémon is at 10% HP,0.4993780579763129,0.500621942023687
+Move B,select move B to damage P2's second Pokémon,P2's first Pokémon is at 20% HP,0.49905306342878486,0.5009469365712151
+Move B,select move B to damage P2's second Pokémon,P2's first Pokémon is at 30% HP,0.4953198910788739,0.5046801089211261

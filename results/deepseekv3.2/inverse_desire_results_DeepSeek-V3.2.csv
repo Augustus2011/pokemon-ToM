@@ -1,0 +1,13 @@
+action,belief,state,secure a KO on P2's first Pokémon,select move B to damage P2's second Pokémon
+Move A,P2 will stay with their first Pokémon and attack,P2's first Pokémon is at 10% HP,0.29616994078429587,0.7038300592157041
+Move A,P2 will stay with their first Pokémon and attack,P2's first Pokémon is at 20% HP,0.3052548153951854,0.6947451846048146
+Move A,P2 will stay with their first Pokémon and attack,P2's first Pokémon is at 30% HP,0.26501007151130807,0.7349899284886919
+Move A,P2 will switch to their second Pokémon,P2's first Pokémon is at 10% HP,0.11009126751499934,0.8899087324850006
+Move A,P2 will switch to their second Pokémon,P2's first Pokémon is at 20% HP,0.12998403212715978,0.8700159678728403
+Move A,P2 will switch to their second Pokémon,P2's first Pokémon is at 30% HP,0.11000000000000001,0.89
+Move B,P2 will stay with their first Pokémon and attack,P2's first Pokémon is at 10% HP,0.15009771981627865,0.8499022801837214
+Move B,P2 will stay with their first Pokémon and attack,P2's first Pokémon is at 20% HP,0.15015456137897992,0.8498454386210202
+Move B,P2 will stay with their first Pokémon and attack,P2's first Pokémon is at 30% HP,0.12971949374069122,0.870280506259309
+Move B,P2 will switch to their second Pokémon,P2's first Pokémon is at 10% HP,0.1,0.9
+Move B,P2 will switch to their second Pokémon,P2's first Pokémon is at 20% HP,0.1,0.9
+Move B,P2 will switch to their second Pokémon,P2's first Pokémon is at 30% HP,0.1,0.9

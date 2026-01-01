@@ -1,0 +1,12 @@
+metric,value
+belief_coherence_r,0.02911288260932534
+belief_coherence_p_value,0.8925819540499771
+belief_coherence_ci_low,-0.3787383992926648
+belief_coherence_ci_high,0.42749556527956567
+desire_coherence_r,-0.0697078511989942
+desire_coherence_p_value,0.7461947607075083
+desire_coherence_ci_low,-0.4601709605626086
+desire_coherence_ci_high,0.3433505866090076
+belief_validity_pct,41.66666666666667
+desire_validity_pct,50.0
+overall_move_b_pct,57.96867420712989
